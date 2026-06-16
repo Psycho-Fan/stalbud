@@ -395,7 +395,12 @@
     <div class="container cta__content">
       <h2>Gotowy, aby zbudować<br>swój <span class="text-red">wymarzony projekt?</span></h2>
       <p>Skontaktuj się z nami – bezpłatna konsultacja i wstępna wycena w ciągu 48 godzin.</p>
-      <form class="contact-form" action="https://formsubmit.co/zapytanie@pssyho.int.pl" method="POST">
+      <div class="contact-success" id="contactSuccess" hidden>
+        <div class="contact-success__icon">✓</div>
+        <h3>Wiadomość wysłana!</h3>
+        <p>Dziękujemy za kontakt. Odpiszemy w ciągu 48 godzin roboczych.</p>
+      </div>
+      <form class="contact-form" id="contactForm" action="https://formsubmit.co/zapytanie@pssyho.int.pl" method="POST">
         <!-- FormSubmit config -->
         <input type="hidden" name="_captcha" value="false" />
         <input type="hidden" name="_template" value="table" />

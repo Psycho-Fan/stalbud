@@ -100,9 +100,22 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // ── FormSubmit – set return URL dynamically ──
+  // ── FormSubmit – set return URL + show success message ──
   const formNext = document.getElementById('formNextUrl');
-  if (formNext) formNext.value = window.location.href.split('#')[0] + '#kontakt';
+  const contactForm = document.getElementById('contactForm');
+  const contactSuccess = document.getElementById('contactSuccess');
+
+  if (formNext) {
+    const base = window.location.href.split('?')[0].split('#')[0];
+    formNext.value = base + '?wyslano=1#kontakt';
+  }
+
+  if (new URLSearchParams(window.location.search).get('wyslano') === '1') {
+    if (contactForm)    contactForm.hidden    = true;
+    if (contactSuccess) contactSuccess.hidden = false;
+    // Clean the URL without reloading
+    history.replaceState(null, '', window.location.pathname + '#kontakt');
+  }
 
   // ── Active nav link on scroll ─────────────
   const sections = document.querySelectorAll('section[id]');
