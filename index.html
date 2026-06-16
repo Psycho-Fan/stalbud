@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StalBud – Generalne Wykonawstwo Budowlane</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#" class="logo">
+        <span class="logo__mark">▲</span>StalBud
+      </a>
+      <nav class="header__nav" id="mainNav">
+        <a href="#o-nas">O nas</a>
+        <a href="#projekty">Projekty</a>
+        <a href="#uslugi">Usługi</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#blog">Blog</a>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:+48123456789" class="header__phone">+48 123 456 789</a>
+        <a href="#kontakt" class="btn btn--red">Kontakt</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__left">
+      <div class="hero__left-content">
+        <p class="eyebrow">Generalne wykonawstwo</p>
+        <h1 class="hero__heading">Gdzie wizja<br>spotyka stal<br>i beton</h1>
+        <p class="hero__desc">StalBud to Twój niezawodny partner w realizacji inwestycji budowlanych – od projektu po klucz. Budujemy z pasją, precyzją i szacunkiem dla każdego terminu.</p>
+        <a href="#projekty" class="btn btn--red">Rozpocznij projekt</a>
+        <div class="hero__badge">
+          <div class="hero__badge-icon">✦</div>
+          <div>
+            <div class="hero__badge-title">Zaufany partner budowlany</div>
+            <div class="hero__badge-sub">Certyfikat ISO 9001:2015</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__right">
+      <div class="img-placeholder img-placeholder--hero">
+        <img src="assets/hero.jpg" alt="Pracownicy budowlani na rusztowaniu przy realizacji inwestycji" loading="eager" decoding="async" />
+        <span>BRAK ZDJĘCIA</span>
+      </div>
+      <div class="hero__overlay-card">
+        <div class="hero__overlay-meta">
+          <span class="tag">Projekt flagowy</span>
+          <span class="tag">2024</span>
+        </div>
+        <div class="hero__overlay-title">Kompleks Mieszkalny Nova Park</div>
+        <div class="hero__overlay-loc">📍 Warszawa, Mokotów</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== O FIRMIE ===== -->
+  <section class="about" id="o-nas">
+    <div class="container about__grid">
+      <div class="about__left">
+        <p class="eyebrow eyebrow--dark">O nas</p>
+        <h2>Zaufani wykonawcy<br>z ponad 15-letnim<br>doświadczeniem</h2>
+        <div class="about__sketch" aria-hidden="true">
+          <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="100" width="60" height="90" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="30" y="70" width="20" height="30" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="80" y="60" width="80" height="130" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="90" y="40" width="20" height="20" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="100" y="20" width="2" height="20" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="170" y="80" width="50" height="110" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="230" y="110" width="80" height="80" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="240" y="90" width="30" height="20" stroke="#e0e0e0" stroke-width="1"/>
+            <line x1="0" y1="190" x2="320" y2="190" stroke="#e0e0e0" stroke-width="1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="about__right">
+        <p class="about__text">Od 2009 roku budujemy nie tylko obiekty, ale też trwałe relacje z naszymi klientami. Zrealizowaliśmy ponad 165 inwestycji na terenie całego kraju – od kameralnych rezydencji, przez osiedla mieszkaniowe, po wielkie obiekty przemysłowe i komercyjne.</p>
+        <p class="about__text">Nasz zespół to ponad 120 specjalistów: inżynierów, architektów i kierowników budów, którzy każdy projekt traktują jak własny. Transparentność, terminowość i najwyższa jakość wykonania – to nasza firma w trzech słowach.</p>
+        <a href="#uslugi" class="btn btn--red">Więcej o nas</a>
+        <div class="about__stats">
+          <div class="stat">
+            <div class="stat__num">100%</div>
+            <div class="stat__label">Zadowolenia klientów</div>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <div class="stat__num">165+</div>
+            <div class="stat__label">Zrealizowanych projektów</div>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <div class="stat__num">15</div>
+            <div class="stat__label">Lat doświadczenia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJEKTY ===== -->
+  <section class="projects" id="projekty">
+    <div class="projects__grid">
+      <div class="projects__left">
+        <p class="eyebrow">Projekty</p>
+        <h2>Wybrane<br>realizacje</h2>
+        <p class="projects__desc">Każdy projekt to nowe wyzwanie, któremu stawiamy czoła z pełnym zaangażowaniem. Poniżej wybrane realizacje, z których jesteśmy szczególnie dumni.</p>
+        <a href="#" class="btn btn--red">Zobacz projekty</a>
+      </div>
+      <div class="projects__right">
+
+        <article class="project-card">
+          <div class="project-card__meta">
+            <span class="tag tag--light">Budownictwo mieszkaniowe</span>
+            <span class="project-card__year">2023</span>
+          </div>
+          <div class="img-placeholder img-placeholder--project">
+            <img src="assets/project-1.jpg" alt="Nowoczesny budynek mieszkalny" loading="lazy" decoding="async" />
+            <span>BRAK ZDJĘCIA</span>
+          </div>
+          <div class="project-card__info">
+            <h3>Nowoczesne osiedle mieszkaniowe</h3>
+            <p>📍 Kraków, Podgórze</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__meta">
+            <span class="tag tag--light">Obiekty przemysłowe</span>
+            <span class="project-card__year">2023</span>
+          </div>
+          <div class="img-placeholder img-placeholder--project">
+            <img src="assets/project-2.jpg" alt="Nowoczesna hala przemysłowa i magazynowa" loading="lazy" decoding="async" />
+            <span>BRAK ZDJĘCIA</span>
+          </div>
+          <div class="project-card__info">
+            <h3>Hala produkcyjna dla firmy logistycznej</h3>
+            <p>📍 Łódź, Widzew</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__meta">
+            <span class="tag tag--light">Rewitalizacja</span>
+            <span class="project-card__year">2022</span>
+          </div>
+          <div class="img-placeholder img-placeholder--project">
+            <img src="assets/project-3.jpg" alt="Prace remontowe wewnątrz modernizowanego budynku" loading="lazy" decoding="async" />
+            <span>BRAK ZDJĘCIA</span>
+          </div>
+          <div class="project-card__info">
+            <h3>Rewitalizacja centrum usługowego</h3>
+            <p>📍 Wrocław, Śródmieście</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== USŁUGI ===== -->
+  <section class="services" id="uslugi">
+    <div class="container">
+      <div class="services__top">
+        <div class="services__top-left">
+          <p class="eyebrow eyebrow--dark">Usługi</p>
+          <h2>Nasze usługi<br>budowlane</h2>
+        </div>
+        <div class="services__top-right">
+          <p>Od pierwszego projektu do ostatniego gwoździa – oferujemy kompleksową obsługę inwestycji budowlanych. Działamy sprawnie, transparentnie i z pełną odpowiedzialnością za wynik.</p>
+          <a href="#kontakt" class="btn btn--red">Zamów wycenę</a>
+        </div>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="24" width="40" height="20" stroke="currentColor" stroke-width="2"/>
+              <path d="M4 24L14 10H34L44 24" stroke="currentColor" stroke-width="2"/>
+              <rect x="18" y="32" width="12" height="12" stroke="currentColor" stroke-width="2"/>
+              <line x1="24" y1="10" x2="24" y2="4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h4>Budownictwo mieszkaniowe</h4>
+          <p>Domy jednorodzinne, bliźniaki, apartamentowce i osiedla. Projektujemy i budujemy przestrzenie, w których ludzie chcą mieszkać.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="12" width="40" height="32" stroke="currentColor" stroke-width="2"/>
+              <line x1="4" y1="12" x2="24" y2="4" stroke="currentColor" stroke-width="2"/>
+              <line x1="24" y1="4" x2="44" y2="12" stroke="currentColor" stroke-width="2"/>
+              <rect x="10" y="26" width="10" height="18" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="28" y="26" width="10" height="18" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="16" y="16" width="16" height="8" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h4>Obiekty komercyjne</h4>
+          <p>Biurowce, centra handlowe, hotele i obiekty użyteczności publicznej. Realizujemy projekty w każdej skali i standardzie.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="20" width="44" height="24" stroke="currentColor" stroke-width="2"/>
+              <path d="M2 20H46" stroke="currentColor" stroke-width="2"/>
+              <line x1="2" y1="20" x2="10" y2="12" stroke="currentColor" stroke-width="2"/>
+              <line x1="10" y1="12" x2="38" y2="12" stroke="currentColor" stroke-width="2"/>
+              <line x1="38" y1="12" x2="46" y2="20" stroke="currentColor" stroke-width="2"/>
+              <rect x="8" y="28" width="8" height="16" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="20" y="28" width="8" height="16" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="32" y="28" width="8" height="16" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h4>Projekty przemysłowe</h4>
+          <p>Hale produkcyjne, magazyny, zakłady przetwórcze i infrastruktura techniczna. Stawiamy na funkcjonalność i trwałość.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="10" width="36" height="32" stroke="currentColor" stroke-width="2"/>
+              <path d="M14 10V6M34 10V6" stroke="currentColor" stroke-width="2"/>
+              <path d="M6 22H42" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="28" cy="30" r="6" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M28 27V33M25 30H31" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h4>Remonty i modernizacje</h4>
+          <p>Kompleksowe remonty budynków, modernizacja elewacji, ocieplenia i rewitalizacje. Przywracamy obiektom dawny blask.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OPINIE ===== -->
+  <section class="testimonials" id="opinie">
+    <div class="container testimonials__grid">
+      <div class="testimonials__left">
+        <p class="eyebrow">Opinie</p>
+        <h2>Co mówią<br>nasi klienci</h2>
+        <div class="testimonials__avatars">
+          <div class="avatar"><img src="assets/avatar-1.jpg" alt="Marek Nowicki" loading="lazy" decoding="async" /></div>
+          <div class="avatar"><img src="assets/avatar-2.jpg" alt="Krzysztof Wierzbicki" loading="lazy" decoding="async" /></div>
+          <div class="avatar"><img src="assets/avatar-3.jpg" alt="Anna Piotrowska" loading="lazy" decoding="async" /></div>
+          <div class="avatar"><img src="assets/avatar-4.jpg" alt="Jan Kowalski" loading="lazy" decoding="async" /></div>
+        </div>
+        <p class="testimonials__count">138+ opinii klientów</p>
+      </div>
+      <div class="testimonials__right">
+        <div class="testimonial-slider" id="testimonialSlider">
+          <div class="testimonial active">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote>„StalBud zrealizował dla nas kompleks mieszkaniowy dokładnie na czas i zgodnie z budżetem. Komunikacja z kierownikiem projektu była wzorowa, a jakość wykonania przeniosła nasze oczekiwania. Polecam bez wahania każdemu inwestorowi."</blockquote>
+            <div class="testimonial__author">
+              <div class="avatar avatar--sm"><img src="assets/avatar-1.jpg" alt="Marek Nowicki" loading="lazy" decoding="async" /></div>
+              <div>
+                <strong>Marek Nowicki</strong>
+                <span>Inwestor prywatny, Warszawa</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote>„Realizacja hali produkcyjnej dla naszego zakładu przebiegła sprawnie i profesjonalnie. Zespół StalBud wykazał się dużą elastycznością i znajomością branży przemysłowej. Efekt końcowy przerósł nasze oczekiwania."</blockquote>
+            <div class="testimonial__author">
+              <div class="avatar avatar--sm"><img src="assets/avatar-2.jpg" alt="Krzysztof Wierzbicki" loading="lazy" decoding="async" /></div>
+              <div>
+                <strong>Krzysztof Wierzbicki</strong>
+                <span>Dyrektor operacyjny, LogiPol S.A.</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote>„Remont biurowca z zachowaniem ciągłości pracy firmy to ogromne wyzwanie. StalBud poradziło sobie z tym znakomicie. Terminowość, porządek na budowie i doskonały kontakt – tak powinna wyglądać każda współpraca."</blockquote>
+            <div class="testimonial__author">
+              <div class="avatar avatar--sm"><img src="assets/avatar-3.jpg" alt="Anna Piotrowska" loading="lazy" decoding="async" /></div>
+              <div>
+                <strong>Anna Piotrowska</strong>
+                <span>Prezes zarządu, TechCenter Sp. z o.o.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial__controls">
+          <button class="arrow-btn" id="prevTestimonial" aria-label="Poprzednia opinia">‹</button>
+          <div class="testimonial__dots" id="testimonialDots"></div>
+          <button class="arrow-btn" id="nextTestimonial" aria-label="Następna opinia">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTNERZY ===== -->
+  <section class="partners">
+    <div class="container">
+      <div class="partners__top">
+        <div class="partners__top-left">
+          <p class="eyebrow eyebrow--dark">Partnerzy</p>
+          <h2>Nasze realizacje powstają<br>dzięki sprawdzonym partnerom</h2>
+        </div>
+        <div class="partners__tabs">
+          <button class="tab-btn active" data-tab="materialy">Materiały</button>
+          <button class="tab-btn" data-tab="technologia">Technologia</button>
+          <button class="tab-btn" data-tab="logistyka">Logistyka</button>
+        </div>
+      </div>
+      <p class="partners__desc">Współpracujemy wyłącznie z certyfikowanymi dostawcami i producentami, których produkty spełniają najwyższe standardy jakości. Sprawdzone partnerstwa to fundament każdej dobrej inwestycji.</p>
+      <div class="partners__logos">
+        <a class="partner-logo" href="https://www.hilti.pl/" target="_blank" rel="noopener noreferrer" aria-label="Hilti">
+          <img class="partner-logo__img" src="assets/partner-hilti.svg" alt="Logo Hilti" loading="lazy" decoding="async" />
+          <span>Hilti</span>
+        </a>
+        <a class="partner-logo" href="https://www.bosch-professional.com/pl/pl/" target="_blank" rel="noopener noreferrer" aria-label="Bosch Professional">
+          <img class="partner-logo__img" src="assets/partner-bosch.svg" alt="Logo Bosch" loading="lazy" decoding="async" />
+          <span>Bosch Professional</span>
+        </a>
+        <a class="partner-logo" href="https://www.knauf.pl/" target="_blank" rel="noopener noreferrer" aria-label="Knauf">
+          <img class="partner-logo__img" src="assets/partner-knauf.svg" alt="Logo Knauf" loading="lazy" decoding="async" />
+          <span>Knauf</span>
+        </a>
+        <a class="partner-logo" href="https://www.saint-gobain.pl/" target="_blank" rel="noopener noreferrer" aria-label="Saint-Gobain">
+          <img class="partner-logo__img partner-logo__img--tall" src="assets/partner-saint-gobain.png" alt="Logo Saint-Gobain" loading="lazy" decoding="async" />
+          <span>Saint-Gobain</span>
+        </a>
+        <a class="partner-logo" href="https://www.siemens.com/pl/pl.html" target="_blank" rel="noopener noreferrer" aria-label="Siemens">
+          <img class="partner-logo__img" src="assets/partner-siemens.svg" alt="Logo Siemens" loading="lazy" decoding="async" />
+          <span>Siemens</span>
+        </a>
+        <a class="partner-logo" href="https://www.volvoce.com/polska/" target="_blank" rel="noopener noreferrer" aria-label="Volvo Construction Equipment">
+          <img class="partner-logo__img" src="assets/partner-volvo.svg" alt="Logo Volvo" loading="lazy" decoding="async" />
+          <span>Volvo CE</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG ===== -->
+  <section class="blog" id="blog">
+    <div class="container blog__grid">
+      <div class="blog__left">
+        <p class="eyebrow eyebrow--dark">Blog</p>
+        <h2>Wiedza i trendy<br>z branży</h2>
+        <p>Dzielimy się doświadczeniem i wiedzą, którą zdobywaliśmy przez 15 lat na budowach w całej Polsce. Czytaj, ucz się, buduj lepiej.</p>
+        <a href="#" class="btn btn--red">Czytaj blog</a>
+      </div>
+      <div class="blog__right">
+        <article class="blog-card">
+          <div class="img-placeholder img-placeholder--blog">
+            <img src="assets/blog-1.jpg" alt="Omówienie planów technicznych i dokumentacji projektowej" loading="lazy" decoding="async" />
+            <span>BRAK ZDJĘCIA</span>
+          </div>
+          <div class="blog-card__body">
+            <span class="blog-card__date">12 czerwca 2026</span>
+            <h4>Jak wybrać wykonawcę generalnego? 7 pytań, które musisz zadać</h4>
+            <a href="#" class="blog-card__link">Czytaj więcej →</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="img-placeholder img-placeholder--blog">
+            <img src="assets/blog-2.jpg" alt="Inżynier budowy korzystający z tabletu na placu budowy" loading="lazy" decoding="async" />
+            <span>BRAK ZDJĘCIA</span>
+          </div>
+          <div class="blog-card__body">
+            <span class="blog-card__date">28 maja 2026</span>
+            <h4>Nowoczesne technologie w budownictwie – co zmienia BIM i prefabrykacja?</h4>
+            <a href="#" class="blog-card__link">Czytaj więcej →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta" id="kontakt">
+    <div class="cta__bg">
+      <div class="img-placeholder img-placeholder--cta">
+        <img src="assets/cta.jpg" alt="Plac budowy z dźwigami o zachodzie słońca" loading="lazy" decoding="async" />
+        <span>BRAK ZDJĘCIA</span>
+      </div>
+    </div>
+    <div class="cta__overlay"></div>
+    <div class="container cta__content">
+      <h2>Gotowy, aby zbudować<br>swój <span class="text-red">wymarzony projekt?</span></h2>
+      <p>Skontaktuj się z nami – bezpłatna konsultacja i wstępna wycena w ciągu 48 godzin.</p>
+      <form class="contact-form" action="https://formsubmit.co/zapytanie@pssyho.int.pl" method="POST">
+        <!-- FormSubmit config -->
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_next" value="" id="formNextUrl" />
+
+        <div class="contact-form__row">
+          <input type="text" name="name" placeholder="Imię i nazwisko" autocomplete="name" required />
+          <input type="email" name="email" placeholder="Adres e-mail" autocomplete="email" required />
+        </div>
+        <input type="text" name="_subject" placeholder="Temat" required />
+        <textarea name="message" rows="5" placeholder="Wiadomość..." required></textarea>
+        <button type="submit" class="btn btn--red btn--lg">Wyślij wiadomość</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col footer__col--brand">
+        <a href="#" class="logo logo--light">
+          <span class="logo__mark">▲</span>StalBud
+        </a>
+        <p>Generalne wykonawstwo budowlane. Budujemy z pasją i precyzją od 2009 roku. Twój partner od fundamentów po dach.</p>
+        <p class="footer__address">ul. Przemysłowa 14, 00-001 Warszawa</p>
+      </div>
+      <div class="footer__col">
+        <h5>Nawigacja</h5>
+        <ul>
+          <li><a href="#o-nas">O nas</a></li>
+          <li><a href="#projekty">Projekty</a></li>
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Usługi</h5>
+        <ul>
+          <li><a href="#">Budownictwo mieszkaniowe</a></li>
+          <li><a href="#">Obiekty komercyjne</a></li>
+          <li><a href="#">Projekty przemysłowe</a></li>
+          <li><a href="#">Remonty i modernizacje</a></li>
+          <li><a href="#">Doradztwo inwestycyjne</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Kontakt</h5>
+        <ul>
+          <li><a href="tel:+48123456789">+48 123 456 789</a></li>
+          <li><a href="mailto:zapytanie@pssyho.int.pl">zapytanie@pssyho.int.pl</a></li>
+          <li>ul. Przemysłowa 14<br>00-001 Warszawa</li>
+          <li>Pon–Pt: 8:00–17:00</li>
+        </ul>
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/company/stalbud" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/stalbud" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/stalbud" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@stalbud" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© 2026 StalBud. Wszelkie prawa zastrzeżone.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Polityka prywatności</a>
+        <a href="#">Warunki korzystania</a>
+      </div>
+      <span class="footer__credit">Created by <strong>pssyho</strong></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
