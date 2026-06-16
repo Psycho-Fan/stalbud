@@ -1262,13 +1262,16 @@ h5 { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transfor
 
 /* ===== CONTACT SUCCESS MESSAGE ===== */
 .contact-success {
-  display: flex;
+  display: none;
   flex-direction: column;
   align-items: flex-start;
   gap: 14px;
   max-width: 560px;
   color: #fff;
   animation: fadeInUp .5s ease both;
+}
+.contact-success.visible {
+  display: flex;
 }
 .contact-success__icon {
   width: 60px;

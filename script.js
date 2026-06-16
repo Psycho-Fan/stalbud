@@ -121,8 +121,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         if (res.ok) {
-          contactForm.hidden    = true;
-          contactSuccess.hidden = false;
+          contactForm.style.display  = 'none';
+          contactSuccess.classList.add('visible');
         } else {
           throw new Error('błąd serwera');
         }
