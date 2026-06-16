@@ -100,21 +100,38 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // ── FormSubmit – set return URL + show success message ──
-  const formNext = document.getElementById('formNextUrl');
-  const contactForm = document.getElementById('contactForm');
+  // ── FormSubmit – AJAX (bez przekierowania) ──
+  const contactForm    = document.getElementById('contactForm');
   const contactSuccess = document.getElementById('contactSuccess');
 
-  if (formNext) {
-    const base = window.location.href.split('?')[0].split('#')[0];
-    formNext.value = base + '?wyslano=1#kontakt';
-  }
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
 
-  if (new URLSearchParams(window.location.search).get('wyslano') === '1') {
-    if (contactForm)    contactForm.hidden    = true;
-    if (contactSuccess) contactSuccess.hidden = false;
-    // Clean the URL without reloading
-    history.replaceState(null, '', window.location.pathname + '#kontakt');
+      const btn = contactForm.querySelector('button[type="submit"]');
+      btn.disabled    = true;
+      btn.textContent = 'Wysyłanie…';
+
+      try {
+        const data = new FormData(contactForm);
+        const res  = await fetch('https://formsubmit.co/ajax/zapytanie@pssyho.int.pl', {
+          method:  'POST',
+          headers: { 'Accept': 'application/json' },
+          body:    data,
+        });
+
+        if (res.ok) {
+          contactForm.hidden    = true;
+          contactSuccess.hidden = false;
+        } else {
+          throw new Error('błąd serwera');
+        }
+      } catch {
+        btn.disabled    = false;
+        btn.textContent = 'Wyślij wiadomość';
+        alert('Wystąpił błąd podczas wysyłania. Spróbuj ponownie lub napisz bezpośrednio na zapytanie@pssyho.int.pl');
+      }
+    });
   }
 
   // ── Active nav link on scroll ─────────────
